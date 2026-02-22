@@ -1,0 +1,251 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/HP/Downloads
+vALU
+Z0 !s110 1765315027
+!i10b 1
+!s100 ;_i6iUEM=cWjX6dDSQnPN0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IP_YOT^<c3bz2QClAVFaSk0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dE:/MIPS
+w1764627835
+8E:/MIPS/ALU.v
+FE:/MIPS/ALU.v
+!i122 344
+L0 1 46
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1765315027.000000
+!s107 E:/MIPS/ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/ALU.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@a@l@u
+vALU_Decoder
+R0
+!i10b 1
+!s100 CSGDU@k7QY38imfV;aXKJ0
+R1
+I::^K[Wk<d@A22HSI7k^`31
+R2
+R3
+w1764965532
+8E:/MIPS/ALU_Decoder.v
+FE:/MIPS/ALU_Decoder.v
+!i122 345
+L0 1 29
+R4
+r1
+!s85 0
+31
+R5
+!s107 E:/MIPS/ALU_Decoder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/ALU_Decoder.v|
+!i113 1
+R6
+R7
+n@a@l@u_@decoder
+vController
+R0
+!i10b 1
+!s100 YI7>@:RYNQbFh`li_NAVI3
+R1
+IHg>gBcWI_4mfVkh;k8liR1
+R2
+R3
+w1764608669
+8E:/MIPS/Controller.v
+FE:/MIPS/Controller.v
+!i122 346
+L0 1 52
+R4
+r1
+!s85 0
+31
+R5
+!s107 E:/MIPS/Controller.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/Controller.v|
+!i113 1
+R6
+R7
+n@controller
+vData_Memory
+Z8 !s110 1765315028
+!i10b 1
+!s100 EB^X@WojozTmkD7O[7ez]2
+R1
+IH`TY2;1E8QdSUEk[7f;d63
+R2
+R3
+w1764627230
+8E:/MIPS/Data_Memory.v
+FE:/MIPS/Data_Memory.v
+!i122 347
+L0 1 34
+R4
+r1
+!s85 0
+31
+R5
+!s107 E:/MIPS/Data_Memory.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/Data_Memory.v|
+!i113 1
+R6
+R7
+n@data_@memory
+vData_Path
+R8
+!i10b 1
+!s100 >=cBO:6kJ<I;55G`Ol1OG2
+R1
+ImfEz:;<oC[5X>3e[GS4hK3
+R2
+R3
+w1764622849
+8E:/MIPS/Data_Path.v
+FE:/MIPS/Data_Path.v
+!i122 348
+L0 1 108
+R4
+r1
+!s85 0
+31
+Z9 !s108 1765315028.000000
+!s107 E:/MIPS/Data_Path.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/Data_Path.v|
+!i113 1
+R6
+R7
+n@data_@path
+vInstruction_Memory
+R8
+!i10b 1
+!s100 27h<?50RBYNR424e8]Jld3
+R1
+IB3[E2<Wkh6RXb3]18hbzo2
+R2
+R3
+w1764618676
+8E:/MIPS/Instruction_Memory.v
+FE:/MIPS/Instruction_Memory.v
+!i122 349
+L0 1 13
+R4
+r1
+!s85 0
+31
+R9
+!s107 E:/MIPS/Instruction_Memory.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/Instruction_Memory.v|
+!i113 1
+R6
+R7
+n@instruction_@memory
+vMain_Decoder
+R8
+!i10b 1
+!s100 A;WoS3N:DW2UMU5]NQJB]0
+R1
+IHK]9G64?ee04MPggHMkFY0
+R2
+R3
+w1764607389
+8E:/MIPS/Main_Decoder.v
+FE:/MIPS/Main_Decoder.v
+!i122 350
+L0 1 117
+R4
+r1
+!s85 0
+31
+R9
+!s107 E:/MIPS/Main_Decoder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/Main_Decoder.v|
+!i113 1
+R6
+R7
+n@main_@decoder
+vMIPS_TB
+R8
+!i10b 1
+!s100 C8Ll]V]B=3bA3nF1^?50^1
+R1
+IGYjk6[L77OY7;NJDLGY0S3
+R2
+R3
+w1765315018
+8E:/MIPS/MIPS_TB.v
+FE:/MIPS/MIPS_TB.v
+!i122 351
+L0 3 67
+R4
+r1
+!s85 0
+31
+R9
+!s107 E:/MIPS/MIPS_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/MIPS_TB.v|
+!i113 1
+R6
+R7
+n@m@i@p@s_@t@b
+vMIPS_TOP
+R8
+!i10b 1
+!s100 NVP;P?C3H`mVL>VCLUWda2
+R1
+IJKWQTF[ObTDo=zcO;O@WF2
+R2
+R3
+w1764627873
+8E:/MIPS/MIPS_TOP.v
+FE:/MIPS/MIPS_TOP.v
+!i122 352
+L0 1 65
+R4
+r1
+!s85 0
+31
+R9
+!s107 E:/MIPS/MIPS_TOP.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/MIPS/MIPS_TOP.v|
+!i113 1
+R6
+R7
+n@m@i@p@s_@t@o@p
+vReg_File
+!s110 1765315029
+!i10b 1
+!s100 VP=YE^C2G[46cF:LZP]`h2
+R1
+ISANi1d]:o;W:i>NZ=h^ed2
+R2
+R3
+w1764622144
+8E:\MIPS\Reg_File.v
+FE:\MIPS\Reg_File.v
+!i122 353
+L0 1 40
+R4
+r1
+!s85 0
+31
+R9
+!s107 E:\MIPS\Reg_File.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:\MIPS\Reg_File.v|
+!i113 1
+R6
+R7
+n@reg_@file

@@ -1,0 +1,71 @@
+E:/MIPS/MIPS_TB.v {1 {vlog -work work -stats=none E:/MIPS/MIPS_TB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module MIPS_TB
+
+Top level modules:
+	MIPS_TB
+
+} {} {}} E:/MIPS/Main_Decoder.v {1 {vlog -work work -stats=none E:/MIPS/Main_Decoder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Main_Decoder
+
+Top level modules:
+	Main_Decoder
+
+} {} {}} E:/MIPS/Instruction_Memory.v {1 {vlog -work work -stats=none E:/MIPS/Instruction_Memory.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Instruction_Memory
+
+Top level modules:
+	Instruction_Memory
+
+} {} {}} E:/MIPS/Data_Path.v {1 {vlog -work work -stats=none E:/MIPS/Data_Path.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Data_Path
+
+Top level modules:
+	Data_Path
+
+} {} {}} E:/MIPS/Data_Memory.v {1 {vlog -work work -stats=none E:/MIPS/Data_Memory.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Data_Memory
+
+Top level modules:
+	Data_Memory
+
+} {} {}} E:/MIPS/ALU.v {1 {vlog -work work -stats=none E:/MIPS/ALU.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} E:/MIPS/ALU_Decoder.v {1 {vlog -work work -stats=none E:/MIPS/ALU_Decoder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU_Decoder
+
+Top level modules:
+	ALU_Decoder
+
+} {} {}} E:/MIPS/MIPS_TOP.v {1 {vlog -work work -stats=none E:/MIPS/MIPS_TOP.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module MIPS_TOP
+
+Top level modules:
+	MIPS_TOP
+
+} {} {}} E:/MIPS/Controller.v {1 {vlog -work work -stats=none E:/MIPS/Controller.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Controller
+
+Top level modules:
+	Controller
+
+} {} {}} E:/MIPS/Reg_File.v {1 {vlog -work work -stats=none {E:\MIPS\Reg_File.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Reg_File
+
+Top level modules:
+	Reg_File
+
+} {} {}}
